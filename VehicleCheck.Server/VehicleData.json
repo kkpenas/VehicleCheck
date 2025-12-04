@@ -1,0 +1,23 @@
+[
+  {
+    "Id": 1,
+    "Year": 2025,
+    "Make": "Toyota",
+    "Model": "Land Cruiser",
+    "LicenseExpiry": "2025-12-15T00:00:00Z"
+  },
+  {
+    "Id": 2,
+    "Year": 2025,
+    "Make": "Mitsubishi",
+    "Model": "Pajero",
+    "LicenseExpiry": "2025-11-28T00:00:00Z"
+  },
+  {
+    "Id": 3,
+    "Year": 2025,
+    "Make": "Ford",
+    "Model": "Ranger",
+    "LicenseExpiry": "2026-01-27T00:00:00Z"
+  }
+]

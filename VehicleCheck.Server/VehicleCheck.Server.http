@@ -1,0 +1,6 @@
+@VehicleCheck.Server_HostAddress = http://localhost:5016
+
+GET {{VehicleCheck.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

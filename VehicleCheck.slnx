@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="vehiclecheck.client/vehiclecheck.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="VehicleCheck.Server/VehicleCheck.Server.csproj" />
+</Solution>
